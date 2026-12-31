@@ -71,6 +71,17 @@ dd{margin:0 0 16px; color:var(--muted)}
 .tags{display:flex; flex-wrap:wrap; gap:8px; margin:auto 0 0}
 .tags span{font:12px 'JetBrains Mono',monospace; color:var(--accent); border:1px solid var(--line); border-radius:99px; padding:3px 10px}
 
+/* equal-size project cards */
+.projects{grid-auto-rows:1fr}
+.projects ul{color:#c3ccda}
+
+/* projects: one row of four on wide screens, stacked on smaller ones */
+.grid.projects{grid-template-columns:repeat(4,1fr); gap:16px; width:min(1280px,100vw - 40px); margin-left:50%; transform:translateX(-50%)}
+.projects .body{padding:20px}
+.projects h3{font-size:18px; margin-bottom:12px}
+.projects ul{font-size:14px; padding-left:16px}
+@media (max-width:1000px){.grid.projects{grid-template-columns:1fr; grid-auto-rows:auto}}
+
 footer{margin-top:88px; padding:28px 0; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
 
 @media (max-width:760px){
@@ -80,6 +91,7 @@ footer{margin-top:88px; padding:28px 0; border-top:1px solid var(--line); color:
   .lead{font-size:18px}
   .stats{grid-template-columns:repeat(2,1fr)}
   .about,.grid,.card.wide:not(.noimg){grid-template-columns:1fr}
+  .projects{grid-auto-rows:auto}
   .card.wide>img{height:220px; min-height:0; border-right:0; border-bottom:1px solid var(--line)}
   .job{grid-template-columns:1fr; gap:16px; padding:22px}
   section{padding-top:64px}
