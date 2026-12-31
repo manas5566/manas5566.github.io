@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Kole Manas Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header id="hero">
+
+<div class="hero-bg"></div>
+
+<div class="hero-content">
+
+<img src="images/manas.jpg" class="profile">
+
+<div class="hero-text">
+
+<h1 id="name">Kole Manas</h1>
+
+<p class="subtitle">
+RTL Design • FPGA Prototyping • Antenna Design
+</p>
+
+</div>
+
+</div>
+
+<div class="floor-grid"></div>
+
+<div class="scroll-indicator">
+scroll ↓
+</div>
+
+</header>
+
+
+<nav id="navbar">
+
+<span id="nav-name">Kole Manas</span>
+
+<div class="nav-right">
+<a href="resume.pdf" download class="resume-btn">
+Resume
+</a>
+<div class="nav-divider"></div>
+
+<div class="nav-icons">
+
+<a href="mailto:manaskole123@gmail.com">
+<i class="fa-solid fa-envelope"></i>
+</a>
+
+<a href="https://github.com/manas5566" target="_blank">
+<i class="fa-brands fa-github"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/k-manas-743681146/" target="_blank">
+<i class="fa-brands fa-linkedin"></i>
+</a>
+
+<a href="https://wa.me/917013363230" target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+
+<section class="section">
+
+<h2>About</h2>
+
+<p>
+I am an Electronics and Communication Engineer with hands-on experience at two of India’s premier research organizations — Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO). At DRDO, I worked on defense-grade antenna systems, while at ISRO I developed motor control systems for space applications, contributing to mission-critical engineering projects. My expertise spans FPGA design, RTL development, embedded systems, antenna engineering, and PCB design, with experience across the complete hardware development cycle — from simulation and modeling to implementation and testing. I graduated from Vellore Institute of Technology with a CGPA of 8.45 and secured a All India Rank of 2344 in EC GATE 2024. I have also competed in national-level engineering hackathons conducted by Indian Institute of Technology Madras and Centre for Development of Advanced Computing, where I translated complex engineering challenges into practical solutions under real-world constraints. I believe great engineering is built on precision, curiosity, and purpose, and that mindset drives every system I design and build.</p>
+
+<section id="experience" class="section">
+
+<h2>Experience</h2>
+
+<div class="exp-container">
+
+<div class="exp-card">
+
+<div class="exp-text">
+
+<h3>Design Intern — DRDO RCI</h3>
+
+<p class="exp-date">Aug 2023 – Nov 2023 | Hyderabad</p>
+
+<ul>
+
+<li>Engineered advanced micro-strip patch antennas integrating Circular and Linear Polarization for T^3 systems.</li>
+
+<li>Configured matching circuits between antenna and couplers to attain inter-port isolation for duplex antennas.</li>
+
+<li>Utilized dual differential feeding with the help of 180 degree rat-race couplers to attain full duplex communication.</li>
+
+</ul>
+
+</div>
+
+<div class="exp-image">
+
+<img src="images/drdo.png">
+
+</div>
+
+</div>
+
+
+
+<div class="exp-card">
+
+<div class="exp-text">
+
+<h3>Internship Trainee — ISRO VSSC</h3>
+
+<p class="exp-date">Nov 2023 – Dec 2023 | Thiruvananthapuram</p>
+
+<ul>
+
+<li>Simulated a three phase BLDC motor using MATLAB SimuLink.</li>
+
+<li>Implemented a PWM generator to generate PWM signals based upon the required trajectory</li>
+
+<li>Integrated a three-phase inverter to energize BLDC motor phases via PWM control.</li>
+
+<li>Tuned the motor using a PID controller for real-time nozzle movement control and trajectory correction.</li>
+
+</ul>
+
+</div>
+
+<div class="exp-image">
+
+<img src="images/isro.png">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="section">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+
+<div class="project-card">
+
+<div class="project-text">
+
+<h3>FIR Filter Optimization</h3>
+
+<p>Developed Arithmetic blocks in Verilog for adders and multipliers that are used to calculate filter response. 
+    Evaluated delay, power, and LUT utilization of the FIR filter with combinations of adders and multipliers. 
+    Implemented 2D FIR filters using separable 1D kernels to reduce computational complexity. 
+    Designed a multiplier-less architecture using Canonical Signed Digit representation to optimize area and power. 
+    Performed edge detection with real-time constraints using FPGA-based implementation.</p>
+
+</div>
+
+<div class="project-image">
+
+<img src="images/fpga.jpg">
+
+</div>
+
+</div>
+
+
+
+<div class="project-card">
+
+<div class="project-text">
+
+<h3>AM Transmitter</h3>
+
+<p>
+Designed and fabricated an AM transmitter on an universal PCB operating at 644.16 KHz.
+Used a 555 timer IC to generate the carrier signal.
+Modulated audio signals through an RLC circuit, Transmitted signals using a helical copper coil antenna.
+</p>
+
+</div>
+
+<div class="project-image">
+
+<img src="images/AM.jpg">
+
+</div>
+
+</div>
+
+
+
+<div class="project-card">
+
+<div class="project-text">
+
+<h3>Wireless Robotic Arm</h3>
+
+<p>
+Assembled a 6-DOF robotic arm with Arduino and Embedded C.
+Enabled remote control via Bluetooth using a custom app built in MIT App Inventor.
+Calibrated servo motor for precise movements and real-time operation
+</p>
+
+</div>
+
+<div class="project-image">
+
+<img src="images/robotic_arm.jpg">
+
+</div>
+
+</section>
+
+<section id="competitions" class="section">
+
+<h2>Technical Competitions & Hackathons</h2>
+
+<div class="competition-container">
+
+
+<div class="competition-card">
+
+<div class="competition-text">
+
+<h3>Caterpillar Autonomy Challenge</h3>
+
+<p class="competition-org">
+IIT Madras | Caterpillar Inc.
+</p>
+
+<ul>
+
+<p>Participated in the Caterpillar Autonomy Challenge at Shaastra 2025, IIT Madras's flagship technical festival, with the core objective of engineering a rover capable of autonomous navigation in unstructured terrain — simulating the demands of real-world space exploration missions.
+Designed and developed a fully autonomous rover with the vision of deploying it in planetary environments where human intervention is impossible. Integrated an ESP-CAM module for live visual feed acquisition and trained a YOLO-based object detection model to enable the rover to identify objects, obstacles, and craters in real time. The rover's autonomous navigation logic was built around this detection pipeline — allowing it to avoid craters, maneuver around obstacles, and execute designated tasks independently.</p>
+
+</ul>
+
+</div>
+
+<div class="competition-image">
+
+<img src="images/rover.jpg">
+
+</div>
+
+</div>
+
+
+
+<div class="competition-card">
+
+<div class="competition-text">
+
+<h3>Digital Design Hackathon</h3>
+
+<p class="competition-org">
+CDAC Bangalore | MeitY | AMD
+</p>
+
+<ul>
+
+<p>Selected among the Top 20 teams out of 10,000+ registrations nationwide at the Chip In Digital Design 100 Hours Hackathon, organized by CDAC Bangalore in collaboration with AMD and CoreEL Technologies.
+Representing Team MUXed Up Minds from VIT Chennai, the challenge involved implementing a real-time image processing application on FPGA using AXI interfaces and RTL design — interfacing HDMI for live video acquisition and implementing edge detection algorithms entirely in hardware for accelerated processing.
+A nationally competitive experience that validated our capabilities in digital design, VLSI, and FPGA-based hardware acceleration.</p>
+
+</ul>
+
+</div>
+
+<div class="competition-image">
+
+<img src="images/fpga_hackathon.jpeg">
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
