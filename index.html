@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kole Manas | VLSI, RTL and FPGA</title>
+<meta name="description" content="Kole Manas, M.Tech VLSI student at NIT Goa. RTL, FPGA and analog layout.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="#top">Kole Manas</a>
+    <div class="links">
+      <a href="#experience">Industrial Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#competitions">Competitions</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn small" href="resume.pdf" download>Resume</a>
+  </div>
+</nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <p class="eyebrow">M.Tech VLSI · NIT Goa · 2026–2028</p>
+    <h1>Kole Manas</h1>
+    <p class="lead">I design digital hardware in Verilog and prototype it on FPGAs.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="mailto:manaskole123@gmail.com">Email me</a>
+    </div>
+  </div>
+  <img class="portrait" src="images/manas.jpg" alt="Portrait of Kole Manas">
+</header>
+
+<main class="wrap">
+
+<ul class="stats">
+  <li><strong>8.45 CGPA</strong><span>B.Tech ECE, VIT Chennai</span></li>
+  <li><strong>8.45 CGPA</strong><span>M.Tech VLSI, NIT Goa</span></li>
+  <li><strong>Top 20</strong><span>of 10,000+ registrations, ChipIN hackathon</span></li>
+  <li><strong>DRDO · ISRO</strong><span>Internships</span></li> 
+</ul>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="about">
+    <div>
+      <p>I am an electronics and communication engineer who has worked on defence antenna systems at DRDO and motor control for space applications at ISRO.</p>
+      <p>I am now studying VLSI Design at NIT Goa, and building analog layout skills in Cadence Virtuoso, from current mirrors towards op-amps and bandgap references.</p>
+    </div>
+    <dl>
+      <dt>Skills</dt><dd>RTL design, FPGA prototyping, AXI, DSP architectures, CMOS circuits, STA, SPI, I2C</dd>
+      <dt>Languages</dt><dd>Verilog, C, Embedded C, MATLAB</dd>
+      <dt>Tools</dt><dd>Cadence Virtuoso, Vivado, Quartus Prime, VisualTCAD, Ansys HFSS, Simulink</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Industrial Experience</h2>
+  <article class="job">
+    <div class="logo"><img src="images/drdo.png" alt="DRDO logo"></div>
+    <div>
+      <h3>Design Intern, DRDO RCI</h3>
+      <p class="meta">Aug – Nov 2023 · Hyderabad</p>
+      <ul>
+        <li>Designed a dual-polarised S-band microstrip patch antenna with a rat-race coupler feed network.</li>
+        <li>Modelled and simulated the antenna and feed in Ansys HFSS, achieving 15 dB Tx/Rx isolation.</li>
+      </ul>
+    </div>
+  </article>
+<article class="job">
+    <div class="logo"><img src="images/isro.png" alt="ISRO logo"></div>
+    <div>
+      <h3>Internship Trainee, ISRO VSSC</h3>
+      <p class="meta">Nov – Dec 2023 · Thiruvananthapuram</p>
+      <ul>
+        <li>Modelled a three-phase BLDC motor drive with a PWM inverter in MATLAB/Simulink.</li>
+        <li>Implemented closed-loop PID control so the motor tracks a reference trajectory.</li>
+      </ul>
+    </div>
+  </article>
+
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid projects">
+    <article class="card">
+      <div class="body">
+        <h3>1D FIR Filter Architectures</h3>
+        <ul>
+          <li>Implemented three architectures in Verilog: fully parallel, fully serial and partly serial.</li>
+          <li>Built seven adders: XOR-MUX, ripple carry, carry look-ahead, carry skip, carry save, carry select and approximate.</li>
+          <li>Verified all 21 architecture and adder combinations with testbenches.</li>
+        </ul>
+        <p class="tags"><span>Verilog</span><span>Vivado</span></p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="body">
+        <h3>16-bit Binary-to-CSD Converter</h3>
+        <ul>
+          <li>CSD uses the digits −1, 0 and 1 with no two adjacent non-zeros, which cuts partial products in multiplication.</li>
+          <li>Implemented two methods: left-to-right and a single-pass bit-transition algorithm.</li>
+          <li>Built basic gates first, then assembled both designs at transistor level in 180 nm CMOS.</li>
+          <li>Compared area, power and propagation delay.</li>
+        </ul>
+        <p class="tags"><span>Cadence Virtuoso</span><span>180 nm CMOS</span></p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="body">
+        <h3>Multirate DSP Pipeline</h3>
+        <ul>
+          <li>Four AXI4-Stream stages: decimate by 3, scale, interpolate by 12, then unpack and scale.</li>
+          <li>Achieved 4× net upsampling of a 1 MHz signal, from 120 MHz to 480 MHz.</li>
+          <li>Designed 51-tap Hamming-windowed FIR filters with 53 dB stopband attenuation.</li>
+          <li>Wrote Q1.31 to Q1.15 conversion IPs with rounding and saturation, and verified results in MATLAB.</li>
+        </ul>
+        <p class="tags"><span>Vivado</span><span>Verilog</span><span>MATLAB</span></p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="body">
+        <h3>FPGA Image Processing and Edge Detection</h3>
+        <ul>
+          <li>Implemented edge detection on grayscale images in Verilog.</li>
+          <li>Built both a direct 3×3 convolution and a separable 2D kernel.</li>
+          <li>Used two line buffers to stream horizontal outputs without storing the full image.</li>
+          <li>Verified the line-buffer and filter modules with testbenches.</li>
+        </ul>
+        <p class="tags"><span>Verilog</span><span>Vivado</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="competitions">
+  <h2>Competitions</h2>
+  <div class="grid">
+    <article class="card">
+      <img src="images/fpga_hackathon.jpeg" alt="Digital design hackathon setup">
+      <div class="body">
+        <h3>Chip In Digital Design Hackathon</h3>
+        <p class="meta">CDAC Bangalore · MeitY · AMD</p>
+        <p class="result">Top 20 of 10,000+ registrations (Team MUXed Up Minds)</p>
+        <p>Built a real-time 1080p HDMI video pipeline on a PYNQ-Z2 with custom IPs: brightness, inversion, HSV and Sobel edge detection, all in hardware.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img src="images/rover.jpg" alt="Autonomous rover">
+      <div class="body">
+        <h3>Caterpillar Autonomy Challenge</h3>
+        <p class="meta">Shaastra 2025 · IIT Madras</p>
+        <p class="result">Autonomous rover for unstructured terrain</p>
+        <p>Streamed video from an ESP-CAM and trained a YOLO model to detect obstacles and craters, which drove the rover's navigation and tasks.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to conversations about VLSI, RTL and FPGA.</p>
+  <div class="actions">
+    <a class="btn primary" href="mailto:manaskole123@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+    <a class="btn" href="https://github.com/manas5566" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/k-manas-743681146/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+    <a class="btn" href="https://wa.me/917013363230" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">© <span id="year">2026</span> Kole Manas. All rights reserved.</footer>
+<script src="script.js"></script>
+</body>
+</html>
